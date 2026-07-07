@@ -1,0 +1,35 @@
+yarr:
+  db: storage.db
+  schedulers:
+    enabled: true
+  unix-socket:
+    path: ""
+
+server:
+  address: 127.0.0.1
+  port: 7070
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css,application/json,application/javascript,image/svg+xml
+    min-response-size: 1B
+  servlet:
+    context-path: ""
+  ssl:
+    enabled: false
+
+logging:
+  file:
+    name: ""
+
+spring:
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    hibernate:
+      ddl-auto: none
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC

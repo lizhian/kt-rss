@@ -1,0 +1,1658 @@
+[
+  {
+    "name": "yarr.YarrApplicationKt__ApplicationContextInitializer",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "kotlin.reflect.jvm.internal.ReflectionFactoryImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.action.internal.ActionLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.BootLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.archive.scan.internal.ScannerLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.beanvalidation.BeanValidationLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.jaxb.JaxbLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.enhance.internal.BytecodeEnhancementLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.enhance.spi.interceptor.BytecodeInterceptorLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.spi.SecondLevelCacheLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.collection.internal.CollectionLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.context.internal.CurrentSessionLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.dialect.DialectLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.internal.NaturalIdLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.internal.PersistenceContextLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.internal.SessionMetricsLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.internal.VersionLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.jdbc.JdbcLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.jdbc.batch.JdbcBatchLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.jdbc.connections.internal.ConnectionProviderLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.jdbc.env.internal.LobCreationLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.engine.jdbc.spi.SQLExceptionLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.event.internal.EntityCopyLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.event.internal.EventListenerLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.id.UUIDLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.id.enhanced.OptimizerLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.id.enhanced.SequenceGeneratorLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.id.enhanced.TableGeneratorLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.CoreMessageLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.SessionFactoryLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.SessionFactoryRegistryMessageLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.SessionLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.ConnectionAccessLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.ConnectionInfoLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.DeprecationLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.IncubationLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.StatisticsLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.internal.log.UrlMessageBundle_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.jpa.internal.JpaLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.loader.ast.internal.MultiKeyLoadLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.metamodel.mapping.MappingModelCreationLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.query.QueryLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.query.hql.HqlLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.beans.internal.BeansMessageLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.jdbc.internal.LogicalConnectionLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.jdbc.internal.ResourceRegistryLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.internal.SynchronizationLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.service.internal.ServiceLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.ast.tree.SqlAstTreeLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.exec.SqlExecLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.model.ModelMutationLogging_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.results.LoadingLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.results.ResultsLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.sql.results.graph.embeddable.EmbeddableLoadingLogger_$logger",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.ColumnOrderingStrategyStandard",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.ColumnOrderingStrategyLegacy",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.ColumnOrderingStrategy",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.community.dialect.SQLiteDialect",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.AbstractAuxiliaryDatabaseObject",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.AuxiliaryDatabaseObject",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.ContributableDatabaseObject",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.Database",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.Exportable",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.ExportableProducer",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.InitCommand",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.NamedAuxiliaryDatabaseObject",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.Namespace",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedName",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedNameImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedNameParser",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedSequenceName",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedTableName",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.QualifiedTypeName",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.Sequence",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.SimpleAuxiliaryDatabaseObject",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.SqlStringGenerationContext",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.model.relational.internal.SqlStringGenerationContextImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AbstractXmlAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AccessJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyDiscriminatorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyDiscriminatorImplicitValuesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyDiscriminatorValueAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyDiscriminatorValuesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeyJavaClassAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeyJavaTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeyJdbcTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeyJdbcTypeCodeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AnyKeyTypeXmlAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ArrayAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AssociationOverrideJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AssociationOverridesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AttributeAccessorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AttributeBinderTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AttributeOverrideJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.AttributeOverridesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.BagAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.BasicJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.BatchSizeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CacheAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CacheableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CascadeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CheckAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CheckConstraintJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ChecksAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollateAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionClassificationXmlAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdJavaClassAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdJavaTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdJdbcTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdJdbcTypeCodeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdMutabilityAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionIdTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionTableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionTypeRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CollectionTypeRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ColumnDefaultAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ColumnResultJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ColumnTransformerAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ColumnTransformersAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CommentAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CommentsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CompositeTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CompositeTypeRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CompositeTypeRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConcreteProxyAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConstructorResultJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConvertJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConverterJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConverterRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConverterRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ConvertsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CreationTimestampAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.CurrentTimestampAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DiscriminatorColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DiscriminatorFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DiscriminatorOptionsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DiscriminatorValueJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DynamicInsertAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.DynamicUpdateAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ElementCollectionJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddableInstantiatorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddableInstantiatorRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddableInstantiatorRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddedColumnNamingAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddedIdJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddedJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EmbeddedTableAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EntityJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EntityListenersJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EntityResultJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EnumeratedJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.EnumeratedValueJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ExcludeDefaultListenersJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ExcludeSuperclassListenersJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ExcludedAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ExtendsXmlAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchOverrideAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchProfileAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchProfileOverrideAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchProfileOverridesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FetchProfilesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FieldResultJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FilterAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FilterDefAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FilterDefsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FilterJoinTableAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FilterJoinTablesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FiltersAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ForeignKeyJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.FractionalSecondsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.GeneratedAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.GeneratedColumnAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.GeneratedValueJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.GenericGeneratorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.GenericGeneratorsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.HQLSelectAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.HistoryPartitioningAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.HistoryTableAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.IdClassJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.IdGeneratorTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.IdJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ImmutableAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ImportedAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.IndexJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.InheritanceJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.InstantiatorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JavaTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JavaTypeRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JavaTypeRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JdbcTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JdbcTypeCodeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JdbcTypeRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JdbcTypeRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinColumnOrFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinColumnsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinColumnsOrFormulasAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.JoinTableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.LazyGroupAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ListIndexBaseAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ListIndexJavaTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ListIndexJdbcTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ListIndexJdbcTypeCodeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.LobJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ManyToAnyAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ManyToManyJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ManyToOneJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyClassJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyCompositeTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyEnumeratedJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJavaTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJdbcTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJdbcTypeCodeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJoinColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJoinColumnsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyMutabilityAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyTemporalJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapKeyTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MappedSuperclassJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MapsIdJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.MutabilityAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedAttributeNodeJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedEntityGraphAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedEntityGraphJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedEntityGraphsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedEntityGraphsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedNativeQueriesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedNativeQueriesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedNativeQueryAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedNativeQueryJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedQueriesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedQueriesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedQueryAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedQueryJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedStoredProcedureQueriesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedStoredProcedureQueryJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NamedSubgraphJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NationalizedAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NativeGeneratorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NaturalIdAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NaturalIdCacheAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NaturalIdClassAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.NotFoundAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OnDeleteAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OneToManyJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OneToOneJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OptimisticLockAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OptimisticLockingAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OrderByJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OrderColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenCheckAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenChecksAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenColumnDefaultAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenColumnDefaultsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenDiscriminatorFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenDiscriminatorFormulasAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFilterDefOverridesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFilterDefsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFilterOverridesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFiltersAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenFormulasAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenGeneratedColumnAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenGeneratedColumnsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenJoinFormulaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenJoinFormulasAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLDeleteAllAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLDeleteAllsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLDeleteAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLDeletesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLInsertAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLInsertsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLOrderAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLOrdersAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLRestrictionAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLRestrictionsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLSelectAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLSelectsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLUpdateAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverriddenSQLUpdatesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.OverrideVersionAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ParamDefAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ParameterAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ParentAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PartitionKeyAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PostLoadJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PostPersistJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PostRemoveJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PostUpdateJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PrePersistJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PreRemoveJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PreUpdateJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PrimaryKeyJoinColumnJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PrimaryKeyJoinColumnsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.PropertyRefAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.QueryCacheLayoutAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.QueryHintJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.RowIdAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLDeleteAllAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLDeleteAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLDeletesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLInsertAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLInsertsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLJoinTableRestrictionAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLOrderAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLRestrictionAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLSelectAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLUpdateAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SQLUpdatesAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SecondaryRowAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SecondaryRowsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SecondaryTableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SecondaryTablesJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SequenceGeneratorJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SequenceGeneratorsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SoftDeleteAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SortComparatorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SortNaturalAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SourceAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SpecializedAnnotationDescriptor",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SqlFragmentAliasAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SqlResultSetMappingJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SqlResultSetMappingsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.StoredProcedureParameterJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.StructAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SubselectAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.SynchronizeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TableGeneratorJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TableGeneratorsJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TableJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TargetEmbeddableAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TargetXmlAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TemporalAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TemporalJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TenantIdAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TimeZoneColumnAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TimeZoneStorageAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TransientJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TypeBinderTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TypeRegistrationAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.TypeRegistrationsAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.UniqueConstraintJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.UpdateTimestampAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.UuidGeneratorAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ValueGenerationTypeAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.VersionJpaAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.boot.models.annotations.internal.ViewAnnotation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.BytecodeEnhancementMetadataNonPojoImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.BytecodeEnhancementMetadataPojoImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.BytecodeProviderInitiator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.ProxyFactoryFactoryInitiator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.SessionFactoryObserverForBytecodeEnhancer",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.BasicProxyFactoryImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.ByteBuddyState",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.BytecodeProviderImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.InvalidPropertyAccessorException",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.PassThroughInterceptor",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.PrivateAccessorException",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.ProxyFactoryFactoryImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.bytebuddy.ReflectionOptimizerImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.none.BytecodeProviderImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.none.DisallowedProxyFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.none.NoProxyFactoryFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.bytecode.internal.none.NoneBasicProxyFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.BasicCacheKeyImplementation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.CacheKeyImplementation",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.CollectionCacheInvalidator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.DefaultCacheKeysFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.DisabledCaching",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.EnabledCaching",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.NaturalIdCacheKey",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.NoCachingRegionFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.NoCachingTransactionSynchronizationImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.QueryResultsCacheImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.RegionFactoryInitiator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.SimpleCacheKeysFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.StandardTimestampsCacheFactory",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.StrategyCreatorRegionFactoryImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.TimestampsCacheDisabledImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.cache.internal.TimestampsCacheEnabledImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.spi.JdbcResourceTransaction",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jdbc.spi.JdbcResourceTransactionAccess",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.DdlTransactionIsolatorJtaImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaLogging",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaPlatformInaccessibleException",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionAdapter",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionAdapterTransactionManagerImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionAdapterUserTransactionImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionCoordinatorBuilderImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionCoordinatorImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.StatusTranslator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.synchronization.RegisteredSynchronization",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.synchronization.SynchronizationCallbackCoordinator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.synchronization.SynchronizationCallbackCoordinatorNonTrackingImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.synchronization.SynchronizationCallbackCoordinatorTrackingImpl",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.hibernate.resource.transaction.backend.jta.internal.synchronization.SynchronizationCallbackTarget",
+    "allDeclaredConstructors": true
+  }
+]

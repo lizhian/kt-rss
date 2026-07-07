@@ -1,0 +1,8 @@
+{
+  "resources": {
+    "includes": [
+      { "pattern": ".*\\.kotlin_builtins$" },
+      { "pattern": "org/hibernate/.*\\.(dtd|xsd)$" }
+    ]
+  }
+}
